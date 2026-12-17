@@ -1,4 +1,4 @@
-# J.A.R.V.I.S. Swappable LLM Agent
+# J.A.R.V.I.S. — A Swappable LLM Agent for Reading, Writing & Managing Files
 
 J.A.R.V.I.S. is a small, local Python command-line assistant that uses an Ollama language model to read, write, and append to files. It also speaks responses and status updates through `pyttsx3`.
 
